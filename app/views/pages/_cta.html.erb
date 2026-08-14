@@ -1,18 +1,16 @@
-<!-- CTA Section -->
-<section id="cta" class="py-12 sm:py-20 bg-charcoal-950">
-    <div class="max-w-4xl mx-auto px-4 sm:px-8 text-center">
-        <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4 sm:mb-6">
-            Ready to reduce technical risk and get back on top of your competition?
-        </h2>
-        <p class="text-lg sm:text-xl text-charcoal-300 mb-4">
-            Let's discuss your technical challenges.
-        </p>
-        <p class="text-charcoal-400 mb-6 sm:mb-8 text-sm sm:text-base">
-            Even if we don't end up working together, you'll leave with a clearer picture of your options.
-        </p>
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <%= link_to "Schedule a Call", contact_path(anchor: "schedule"), class: "w-full sm:w-auto bg-accent-600 text-white px-8 py-3 rounded-md text-base sm:text-lg font-medium hover:bg-accent-700 transition-colors" %>
-            <%= link_to "Send a Message", contact_path(anchor: "message"), class: "w-full sm:w-auto border border-charcoal-600 text-white px-8 py-3 rounded-md text-base sm:text-lg font-medium hover:bg-charcoal-900 transition-colors" %>
+<section id="cta" class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+            <div class="lg:col-span-8">
+                <div class="eyebrow text-accent-500 mb-4">Start the conversation</div>
+                <h2 class="text-3xl sm:text-5xl font-semibold tracking-tightest text-ink leading-[1.05]">
+                    A 60-minute call. No pitch, no pressure &mdash; just a straight read on what you&rsquo;re dealing with.
+                </h2>
+            </div>
+            <div class="lg:col-span-4 flex flex-col gap-3">
+                <%= link_to "Book a triage call", contact_path(anchor: "schedule"), class: "inline-flex items-center justify-between gap-2 bg-ink text-paper px-6 py-4 rounded-md text-base font-medium hover:bg-accent-500 transition-colors" %>
+                <%= link_to "Send a message instead", contact_path(anchor: "message"), class: "inline-flex items-center justify-between gap-2 border border-ink text-ink px-6 py-4 rounded-md text-base font-medium hover:bg-ink hover:text-paper transition-colors" %>
+            </div>
         </div>
     </div>
 </section>

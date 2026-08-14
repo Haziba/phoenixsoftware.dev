@@ -1,5 +1,6 @@
 class PagesController < ApplicationController
   def home
+    @latest_posts = Post.all.first(2)
   end
 
   def case_studies

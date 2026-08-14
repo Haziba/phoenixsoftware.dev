@@ -4,8 +4,6 @@ date: 2026-02-06
 description: "Legacy software doesn't just make development harder. It limits how a business can respond to change."
 ---
 
-# The Price of Fragile Systems
-
 Legacy software doesn't just make development harder. It limits how a business can respond to change.
 
 When systems are old, fragile, and hard to understand, every change carries risk. Over time, that risk shapes behaviour. Decisions get delayed. Requests get deprioritised. The business learns to work around the software instead of through it.

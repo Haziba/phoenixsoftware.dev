@@ -1,173 +1,134 @@
-<!-- Page Header -->
-<section class="bg-charcoal-800 py-12 sm:py-16">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">Case Studies</h1>
-        <p class="text-lg sm:text-xl text-charcoal-200 max-w-3xl">
-            The following projects highlight my approach to stabilising, consolidating, and modernising real-world systems (often across multiple technologies) while delivering meaningful improvements without unnecessary risk.
-        </p>
-    </div>
-</section>
-
-<!-- Hydro International -->
-<section id="hydro" class="py-12 sm:py-16 bg-charcoal-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="mb-6 sm:mb-8">
-            <div class="text-accent-500 font-medium mb-2 text-sm">ENTERPRISE LEGACY MIGRATION</div>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3 sm:mb-4">Hydro International  - Internal Systems Modernisation</h2>
-            <p class="text-base sm:text-lg text-charcoal-200 max-w-3xl">
-                Brought in to modernise Hydro International's internal project tracking systems ahead of a security audit. The platform consisted of a classic ASP application alongside an ageing Ruby on Rails system with growing operational risk.
+<!-- Page header -->
+<section class="bg-paper border-b border-rule">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-14 sm:pb-20">
+        <div class="max-w-4xl">
+            <div class="eyebrow text-accent-500 mb-6">Case studies</div>
+            <h1 class="text-4xl sm:text-6xl font-semibold tracking-tightest leading-[1.05] text-ink mb-8">
+                Real systems. Real risk. Shipped without drama.
+            </h1>
+            <p class="text-lg sm:text-xl text-muted leading-relaxed max-w-2xl">
+                A selection of projects &mdash; stabilising, consolidating, and modernising real-world platforms across multiple technologies, without unnecessary risk.
             </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-8 mb-8 sm:mb-12">
-            <div class="bg-charcoal-800 border border-charcoal-700 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE CHALLENGE</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">Years of accumulated technical debt, fragile behaviour, and security concerns made a direct rewrite risky. The business needed to pass audit requirements while keeping day-to-day operations running.</p>
-            </div>
-            <div class="bg-charcoal-800 border border-charcoal-700 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE APPROACH</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">Stabilised key issues first to reduce immediate pain. Introduced a new application in parallel and redirected traffic through it, progressively replacing pages and endpoints while delegating to the legacy system underneath. Functionality was migrated incrementally using a strangler-fig approach, removing legacy code as new equivalents were deployed and verified.</p>
-            </div>
-            <div class="bg-charcoal-800 border border-charcoal-700 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE OUTCOME</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">A smooth migration with minimal disruption. The resulting system reduced technical debt, met audit requirements, and gave the business a platform that was easier to change and maintain.</p>
-            </div>
-        </div>
-
-        <div>
-            <div class="text-sm text-charcoal-400 mb-3">KEY CAPABILITIES</div>
-            <div class="flex flex-wrap gap-2">
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Legacy stabilisation</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Incremental migration</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Platform consolidation</span>
-            </div>
         </div>
     </div>
 </section>
 
-<!-- Matalan -->
-<section id="matalan" class="py-12 sm:py-16 bg-charcoal-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="mb-6 sm:mb-8">
-            <div class="text-accent-500 font-medium mb-2 text-sm">LARGE-SCALE DATA MIGRATION</div>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3 sm:mb-4">Matalan  - Digital Asset Repository Migration</h2>
-            <p class="text-base sm:text-lg text-charcoal-200 max-w-3xl">
-                Architected and delivered a large-scale migration of Matalan's image asset repository to a new platform provider, involving millions of images and complex metadata transformation.
-            </p>
-        </div>
+<%
+  studies = [
+    {
+      id: "hydro",
+      eyebrow: "Enterprise legacy migration",
+      client: "Hydro International",
+      title: "Internal systems modernisation",
+      lead: "Modernised a project-tracking platform ahead of a security audit &mdash; a classic ASP application alongside an ageing Rails system, both carrying growing operational risk.",
+      metric: "Passed audit",
+      metric_label: "with no rewrite required",
+      challenge: "Years of technical debt, fragile behaviour, and security concerns made a direct rewrite risky. The business needed to pass audit requirements while keeping day-to-day operations running.",
+      approach: "Stabilised the loudest issues first to reduce pain. Introduced a new application in parallel, redirected traffic through it, progressively replacing pages and endpoints while delegating to the legacy system underneath. Functionality migrated incrementally using a strangler-fig approach.",
+      outcome: "A smooth migration with minimal disruption. Reduced technical debt, met audit requirements, and gave the business a platform that was easier to change and maintain.",
+      tags: ["Legacy stabilisation", "Incremental migration", "Platform consolidation"]
+    },
+    {
+      id: "matalan",
+      eyebrow: "Large-scale data migration",
+      client: "Matalan",
+      title: "Digital asset repository migration",
+      lead: "Architected and delivered a large-scale migration of Matalan&rsquo;s image asset repository to a new platform provider &mdash; millions of images and complex metadata transformation.",
+      metric: "30 min",
+      metric_label: "to migrate what was planned to take 36 hours",
+      challenge: "The existing plan relied on a high-risk, 36-hour upload window with limited rollback options. Failure would have caused significant disruption.",
+      approach: "Designed a distributed ETL pipeline made up of small, focused services, each handling one stage. Stages ran in parallel with clear checkpoints and idempotent operations to allow safe retries and rollbacks.",
+      outcome: "Millions of images migrated successfully in around 30 minutes. A risky one-off process was replaced with a fast, repeatable, observable migration system.",
+      tags: ["High-volume ETL", "Distributed systems", "Risk reduction"]
+    },
+    {
+      id: "rent-to-own",
+      eyebrow: "Platform consolidation",
+      client: "Rent to Own",
+      title: "Platform migration & modernisation",
+      lead: "Brought in to consolidate a split platform built across C# Entity Framework and Ruby on Rails into a single, modern Rails application.",
+      metric: "1 platform",
+      metric_label: "down from two, with zero-downtime cutover",
+      challenge: "The system was brittle, slow to change, and prone to operational issues including frequent SSL problems. Payments were tied to legacy PayPal subscriptions, limiting flexibility.",
+      approach: "Resolved infrastructure issues first to improve reliability. Migrated functionality into a single Rails platform using Turbo to deliver a fast, SPA-like experience without frontend complexity. Established a clear path from PayPal to Stripe and deployed the new frontend and admin using blue-green deployments.",
+      outcome: "A unified, performant platform that allowed the business to move faster and adapt as requirements changed.",
+      tags: ["Platform consolidation", "Payments migration", "Turbo / Hotwire", "Zero-downtime deploys"]
+    },
+    {
+      id: "actionpark",
+      eyebrow: "Framework modernisation",
+      client: "ActionPark",
+      title: "Rails & frontend upgrade",
+      lead: "Modernised an ActionPark platform built on Matestack, an unsupported framework that introduced long-term risk.",
+      metric: "4× faster",
+      metric_label: "load times on key screens after migration",
+      challenge: "Outdated dependencies and a bespoke frontend abstraction limited upgrades, hiring, and performance improvements.",
+      approach: "Upgraded Ruby to a current stable version and migrated views and interactions from Matestack to Hotwire and Turbo, preserving existing behaviour while simplifying the stack.",
+      outcome: "A maintainable, modern Rails application with load times on key screens improved by up to 4×.",
+      tags: ["Framework migration", "Performance optimisation", "Hotwire adoption"]
+    }
+  ]
+%>
 
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-8 mb-8 sm:mb-12">
-            <div class="bg-charcoal-700 border border-charcoal-600 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE CHALLENGE</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">The existing plan relied on a high-risk, 36-hour upload window with limited rollback options. Failure would have caused significant disruption.</p>
-            </div>
-            <div class="bg-charcoal-700 border border-charcoal-600 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE APPROACH</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">Designed a distributed ETL pipeline made up of small, focused services, each handling a single stage of the process. Stages ran in parallel, with clear checkpoints and idempotent operations to allow safe retries and rollbacks.</p>
-            </div>
-            <div class="bg-charcoal-700 border border-charcoal-600 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE OUTCOME</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">Millions of images migrated successfully in around 30 minutes. A risky one-off process was replaced with a fast, repeatable, and observable migration system.</p>
-            </div>
-        </div>
+<% studies.each_with_index do |s, i| %>
+    <section id="<%= s[:id] %>" class="border-t border-rule bg-<%= i.even? ? 'paper' : 'panel/50' %>">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16">
+                <div class="lg:col-span-4 lg:sticky lg:top-8 self-start">
+                    <div class="stat-num text-sm text-muted mb-3">0<%= i + 1 %> &nbsp;/&nbsp; 0<%= studies.length %></div>
+                    <div class="eyebrow text-accent-500 mb-4"><%= s[:eyebrow] %></div>
+                    <div class="font-semibold text-ink text-lg tracking-tight"><%= s[:client] %></div>
+                    <h2 class="text-2xl sm:text-3xl font-semibold tracking-tightest text-ink leading-tight mt-1 mb-6"><%= s[:title] %></h2>
+                    <p class="text-muted leading-relaxed"><%= s[:lead].html_safe %></p>
 
-        <div>
-            <div class="text-sm text-charcoal-400 mb-3">KEY CAPABILITIES</div>
-            <div class="flex flex-wrap gap-2">
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">High-volume ETL</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Distributed systems</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Risk reduction</span>
-            </div>
-        </div>
-    </div>
-</section>
+                    <div class="mt-8 border-l-2 border-accent-500 pl-5">
+                        <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink leading-none"><%= s[:metric] %></div>
+                        <div class="text-muted text-sm mt-2 leading-snug"><%= s[:metric_label] %></div>
+                    </div>
+                </div>
 
-<!-- Rent to Own -->
-<section id="rent-to-own" class="py-12 sm:py-16 bg-charcoal-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="mb-6 sm:mb-8">
-            <div class="text-accent-500 font-medium mb-2 text-sm">PLATFORM CONSOLIDATION</div>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3 sm:mb-4">Rent to Own  - Platform Migration & Modernisation</h2>
-            <p class="text-base sm:text-lg text-charcoal-200 max-w-3xl">
-                Brought in to consolidate a split platform built across C# Entity Framework and Ruby on Rails into a single, modern Rails application.
-            </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-8 mb-8 sm:mb-12">
-            <div class="bg-charcoal-800 border border-charcoal-700 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE CHALLENGE</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">The system was brittle, slow to change, and prone to operational issues, including frequent SSL problems. Payments were tied to legacy PayPal subscriptions, limiting flexibility.</p>
-            </div>
-            <div class="bg-charcoal-800 border border-charcoal-700 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE APPROACH</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">Resolved infrastructure issues first, improving reliability. Migrated functionality into a single Rails platform using Turbo to deliver a fast, SPA-like experience without frontend complexity. Established a clear path from PayPal to Stripe subscriptions and deployed the new frontend and admin using blue-green deployments.</p>
-            </div>
-            <div class="bg-charcoal-800 border border-charcoal-700 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE OUTCOME</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">A unified, performant platform that allowed the business to move faster and adapt as requirements changed.</p>
-            </div>
-        </div>
-
-        <div>
-            <div class="text-sm text-charcoal-400 mb-3">KEY CAPABILITIES</div>
-            <div class="flex flex-wrap gap-2">
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Platform consolidation</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Payments migration</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Turbo / Hotwire</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Zero-downtime deploys</span>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ActionPark -->
-<section id="actionpark" class="py-12 sm:py-16 bg-charcoal-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="mb-6 sm:mb-8">
-            <div class="text-accent-500 font-medium mb-2 text-sm">FRAMEWORK MODERNISATION</div>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3 sm:mb-4">ActionPark  - Rails & Frontend Upgrade</h2>
-            <p class="text-base sm:text-lg text-charcoal-200 max-w-3xl">
-                Modernised an ActionPark platform built on Matestack, an unsupported framework that introduced long-term risk.
-            </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-8 mb-8 sm:mb-12">
-            <div class="bg-charcoal-700 border border-charcoal-600 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE CHALLENGE</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">Outdated dependencies and a bespoke frontend abstraction limited upgrades, hiring, and performance improvements.</p>
-            </div>
-            <div class="bg-charcoal-700 border border-charcoal-600 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE APPROACH</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">Upgraded Ruby to a current stable version and migrated views and interactions from Matestack to Hotwire and Turbo, preserving existing behaviour while simplifying the stack.</p>
-            </div>
-            <div class="bg-charcoal-700 border border-charcoal-600 p-4 sm:p-6 rounded-lg">
-                <div class="text-sm text-charcoal-400 mb-2">THE OUTCOME</div>
-                <p class="text-charcoal-100 text-sm sm:text-base">A maintainable, modern Rails application with load times on key screens improved by up to 4x.</p>
+                <div class="lg:col-span-8 space-y-8">
+                    <div class="border-t border-rule pt-6">
+                        <div class="eyebrow text-muted mb-3">The challenge</div>
+                        <p class="text-ink/85 leading-relaxed"><%= s[:challenge] %></p>
+                    </div>
+                    <div class="border-t border-rule pt-6">
+                        <div class="eyebrow text-muted mb-3">The approach</div>
+                        <p class="text-ink/85 leading-relaxed"><%= s[:approach] %></p>
+                    </div>
+                    <div class="border-t border-rule pt-6">
+                        <div class="eyebrow text-muted mb-3">The outcome</div>
+                        <p class="text-ink/85 leading-relaxed"><%= s[:outcome] %></p>
+                    </div>
+                    <div class="border-t border-rule pt-6">
+                        <div class="eyebrow text-muted mb-3">Capabilities</div>
+                        <div class="flex flex-wrap gap-2">
+                            <% s[:tags].each do |tag| %>
+                                <span class="font-mono text-xs bg-white border border-rule text-ink px-2.5 py-1 rounded"><%= tag %></span>
+                            <% end %>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
+    </section>
+<% end %>
 
-        <div>
-            <div class="text-sm text-charcoal-400 mb-3">KEY CAPABILITIES</div>
-            <div class="flex flex-wrap gap-2">
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Framework migration</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Performance optimisation</span>
-                <span class="bg-charcoal-700 text-charcoal-200 px-3 py-1 rounded text-xs sm:text-sm">Hotwire adoption</span>
+<!-- Stack -->
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="md:col-span-1">
+                <div class="eyebrow text-accent-500 mb-3">Stack</div>
+                <h3 class="text-xl font-semibold tracking-tight text-ink leading-snug">Delivered across languages, clouds and databases.</h3>
             </div>
-        </div>
-    </div>
-</section>
-
-<!-- Technology Experience -->
-<section id="technology" class="py-12 sm:py-16 bg-charcoal-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="max-w-3xl">
-            <h2 class="text-xl sm:text-2xl font-bold text-white mb-4">Technology Experience</h2>
-            <p class="text-charcoal-200 mb-4 text-sm sm:text-base">
-                I primarily work with Ruby on Rails, React, React Native, C#, Node.js, and PHP, and have delivered systems across AWS, GCP, and Azure. I've worked with relational and non-relational databases including PostgreSQL, MySQL, SQL Server, MongoDB, and DynamoDB.
-            </p>
+            <div class="md:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-3 self-center">
+                <% %w[Ruby\ on\ Rails Hotwire React React\ Native C# .NET Node.js PHP PostgreSQL MySQL SQL\ Server MongoDB DynamoDB AWS GCP Azure].each do |t| %>
+                    <div class="font-mono text-sm text-ink"><%= t %></div>
+                <% end %>
+            </div>
         </div>
     </div>
 </section>
 
 <%= render "pages/cta" %>
-

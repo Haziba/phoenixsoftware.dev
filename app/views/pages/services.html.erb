@@ -1,111 +1,137 @@
-<!-- Page Header -->
-<section class="bg-charcoal-800 py-12 sm:py-16">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">Services</h1>
-        <p class="text-lg sm:text-xl text-charcoal-200 max-w-3xl">
-            I help businesses stabilise, modernise, and regain control of legacy systems. Whether you need a second opinion, a clear plan, or hands-on delivery, there's a service to fit.
-        </p>
+<!-- Page header -->
+<section class="bg-paper border-b border-rule">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-14 sm:pb-20">
+        <div class="max-w-4xl">
+            <div class="eyebrow text-accent-500 mb-6">Services</div>
+            <h1 class="text-4xl sm:text-6xl font-semibold tracking-tightest leading-[1.05] text-ink mb-8">
+                Three ways to get from fragile to solid.
+            </h1>
+            <p class="text-lg sm:text-xl text-muted leading-relaxed max-w-2xl">
+                Whether you need a second opinion, a plan you can act on, or hands-on delivery &mdash; every engagement starts with an honest conversation.
+            </p>
+        </div>
     </div>
 </section>
 
-<!-- Core Services -->
-<section id="core-services" class="py-12 sm:py-20 bg-charcoal-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8">
-            <!-- Legacy System Triage -->
-            <div id="service-triage" class="bg-charcoal-800 border border-charcoal-700 p-6 sm:p-8 rounded-lg flex flex-col">
-                <div class="mb-4 sm:mb-6">
-                    <div class="flex items-center justify-between mb-3">
-                        <h3 class="text-lg sm:text-xl font-semibold text-white">Legacy System Triage</h3>
-                        <span class="bg-accent-600 text-white text-xs font-medium px-2 py-1 rounded">Free</span>
-                    </div>
-                    <p class="text-charcoal-300 text-sm sm:text-base mb-4">A short call to sanity-check your situation.</p>
-                    <p class="text-charcoal-400 text-sm">We'll walk through your system, the pain points, and what's making change slow or risky. You'll get an honest view on what's going wrong and whether it's worth fixing.</p>
-                </div>
+<!-- Services -->
+<section id="core-services" class="bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 space-y-16 sm:space-y-24">
 
-                <div class="mb-6">
-                    <div class="text-sm text-charcoal-400 mb-2">Good fit if:</div>
-                    <ul class="space-y-2">
-                        <li class="flex items-start text-charcoal-200 text-sm">
-                            <i class="fa-solid fa-check text-accent-500 mr-2 mt-0.5 shrink-0"></i>
-                            Your system feels fragile or hard to change
-                        </li>
-                        <li class="flex items-start text-charcoal-200 text-sm">
-                            <i class="fa-solid fa-check text-accent-500 mr-2 mt-0.5 shrink-0"></i>
-                            You're unsure how serious the risk really is
-                        </li>
+        <!-- 01 Triage -->
+        <article id="service-triage" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 pt-4 border-t-2 border-ink">
+            <div class="lg:col-span-4">
+                <div class="stat-num text-sm text-muted mb-3 mt-4">01</div>
+                <div class="inline-flex items-center gap-2 font-mono text-xs bg-accent-500 text-paper px-2.5 py-1 rounded mb-4">FREE</div>
+                <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-ink mb-3">Legacy system triage</h2>
+                <p class="text-muted leading-relaxed">A short call to sanity-check your situation.</p>
+            </div>
+            <div class="lg:col-span-5 mt-4 space-y-5 text-ink/85 leading-relaxed">
+                <p>We&rsquo;ll walk through your system, the pain points, and what&rsquo;s making change slow or risky. You&rsquo;ll leave with an honest view on what&rsquo;s going wrong and whether it&rsquo;s worth fixing.</p>
+                <div>
+                    <div class="eyebrow text-muted mb-3">Good fit if</div>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> Your system feels fragile or hard to change</li>
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> You&rsquo;re unsure how serious the risk really is</li>
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> You want a second opinion before spending money on a rewrite</li>
                     </ul>
                 </div>
-
-                <div class="mt-auto pt-4 border-t border-charcoal-700">
-                    <div class="text-sm text-charcoal-200 mb-1"><span class="text-charcoal-400">Outcome:</span> Clarity on next steps</div>
-                    <div class="text-sm text-charcoal-200 mb-1"><span class="text-charcoal-400">Time:</span> 60-90 minutes</div>
-                    <div class="text-sm text-charcoal-200 mb-4"><span class="text-charcoal-400">Cost:</span> Free</div>
-                    <%= link_to "Schedule a Call", contact_path(anchor: "schedule"), class: "block text-center bg-accent-600 text-white px-6 py-2 rounded-md hover:bg-accent-700 transition-colors text-sm font-medium" %>
-                </div>
             </div>
-
-            <!-- Legacy Assessment & Migration Plan -->
-            <div id="service-assessment" class="bg-charcoal-800 border border-charcoal-700 p-6 sm:p-8 rounded-lg flex flex-col">
-                <div class="mb-4 sm:mb-6">
-                    <h3 class="text-lg sm:text-xl font-semibold text-white mb-3">Legacy Assessment & Migration Plan</h3>
-                    <p class="text-charcoal-300 text-sm sm:text-base mb-4">Clarity without the commitment.</p>
-                    <p class="text-charcoal-400 text-sm">I take ownership of understanding your system properly and produce a clear, pragmatic plan to move it toward a modern, secure, maintainable platform without the need for risky rewrites.</p>
+            <div class="lg:col-span-3 mt-4 border border-rule bg-panel/50 rounded-lg p-6 space-y-4">
+                <div>
+                    <div class="eyebrow text-muted">Time</div>
+                    <div class="font-mono text-sm text-ink mt-1">60–90 minutes</div>
                 </div>
+                <div>
+                    <div class="eyebrow text-muted">Cost</div>
+                    <div class="font-mono text-sm text-ink mt-1">Free</div>
+                </div>
+                <div>
+                    <div class="eyebrow text-muted">Outcome</div>
+                    <div class="text-sm text-ink mt-1 leading-snug">Clarity on next steps</div>
+                </div>
+                <%= link_to "Book a call →", contact_path(anchor: "schedule"), class: "block text-center bg-ink text-paper px-4 py-3 rounded-md text-sm font-medium hover:bg-accent-500 transition-colors mt-2" %>
+            </div>
+        </article>
 
-                <div class="mb-6">
-                    <div class="text-sm text-charcoal-400 mb-2">Good fit if:</div>
-                    <ul class="space-y-2">
-                        <li class="flex items-start text-charcoal-200 text-sm">
-                            <i class="fa-solid fa-check text-accent-500 mr-2 mt-0.5 shrink-0"></i>
-                            You want a roadmap to a proper solution
-                        </li>
-                        <li class="flex items-start text-charcoal-200 text-sm">
-                            <i class="fa-solid fa-check text-accent-500 mr-2 mt-0.5 shrink-0"></i>
-                            You need confidence before starting build work
-                        </li>
+        <!-- 02 Assessment -->
+        <article id="service-assessment" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 pt-4 border-t-2 border-ink">
+            <div class="lg:col-span-4">
+                <div class="stat-num text-sm text-muted mb-3 mt-4">02</div>
+                <div class="inline-flex items-center gap-2 font-mono text-xs bg-ink text-paper px-2.5 py-1 rounded mb-4">MOST COMMON</div>
+                <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-ink mb-3">Assessment & migration plan</h2>
+                <p class="text-muted leading-relaxed">Clarity without the commitment.</p>
+            </div>
+            <div class="lg:col-span-5 mt-4 space-y-5 text-ink/85 leading-relaxed">
+                <p>I take ownership of understanding your system properly and produce a clear, pragmatic plan to move it toward a modern, secure, maintainable platform &mdash; without the risky rewrites.</p>
+                <div>
+                    <div class="eyebrow text-muted mb-3">You get</div>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> A written system audit covering risk, coupling and seams</li>
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> A sequenced modernisation plan with cost bands and dependencies</li>
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> A working session with your team to pressure-test the plan</li>
                     </ul>
                 </div>
-
-                <div class="mt-auto pt-4 border-t border-charcoal-700">
-                    <div class="text-sm text-charcoal-200 mb-1"><span class="text-charcoal-400">Outcome:</span> A plan to a resolution</div>
-                    <div class="text-sm text-charcoal-200 mb-1"><span class="text-charcoal-400">Typical engagements from:</span> £15,000</div>
-                    <div class="text-sm text-charcoal-200"><span class="text-charcoal-400">Duration:</span> 2-4 weeks</div>
-                </div>
             </div>
-
-            <!-- Migration & Modernisation Delivery -->
-            <div id="service-delivery" class="bg-charcoal-800 border border-charcoal-700 p-6 sm:p-8 rounded-lg flex flex-col">
-                <div class="mb-4 sm:mb-6">
-                    <h3 class="text-lg sm:text-xl font-semibold text-white mb-3">Migration & Modernisation Delivery</h3>
-                    <p class="text-charcoal-300 text-sm sm:text-base mb-4">I take the problem off your plate.</p>
-                    <p class="text-charcoal-400 text-sm">I stabilise and modernise the system incrementally. Reducing technical debt, improving reliability, and bringing security and performance up to current standards with minimal disruption to the business.</p>
+            <div class="lg:col-span-3 mt-4 border border-rule bg-panel/50 rounded-lg p-6 space-y-4">
+                <div>
+                    <div class="eyebrow text-muted">Duration</div>
+                    <div class="font-mono text-sm text-ink mt-1">2–4 weeks</div>
                 </div>
+                <div>
+                    <div class="eyebrow text-muted">From</div>
+                    <div class="font-mono text-lg text-ink mt-1">£15,000</div>
+                </div>
+                <div>
+                    <div class="eyebrow text-muted">Outcome</div>
+                    <div class="text-sm text-ink mt-1 leading-snug">A plan to a resolution</div>
+                </div>
+                <%= link_to "Discuss an assessment →", contact_path(anchor: "message"), class: "block text-center bg-ink text-paper px-4 py-3 rounded-md text-sm font-medium hover:bg-accent-500 transition-colors mt-2" %>
+            </div>
+        </article>
 
-                <div class="mb-6">
-                    <div class="text-sm text-charcoal-400 mb-2">Good fit if:</div>
-                    <ul class="space-y-2">
-                        <li class="flex items-start text-charcoal-200 text-sm">
-                            <i class="fa-solid fa-check text-accent-500 mr-2 mt-0.5 shrink-0"></i>
-                            The system needs to be reliable and secure
-                        </li>
-                        <li class="flex items-start text-charcoal-200 text-sm">
-                            <i class="fa-solid fa-check text-accent-500 mr-2 mt-0.5 shrink-0"></i>
-                            You don't want to tie up internal developers
-                        </li>
+        <!-- 03 Delivery -->
+        <article id="service-delivery" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 pt-4 border-t-2 border-ink">
+            <div class="lg:col-span-4">
+                <div class="stat-num text-sm text-muted mb-3 mt-4">03</div>
+                <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-ink mb-3">Migration & modernisation</h2>
+                <p class="text-muted leading-relaxed">I take the problem off your plate.</p>
+            </div>
+            <div class="lg:col-span-5 mt-4 space-y-5 text-ink/85 leading-relaxed">
+                <p>I stabilise and modernise the system incrementally &mdash; reducing technical debt, improving reliability, and bringing security and performance up to current standards with minimal disruption to the business.</p>
+                <div>
+                    <div class="eyebrow text-muted mb-3">Good fit if</div>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> The system needs to be reliable and secure, quickly</li>
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> You don&rsquo;t want to tie up internal engineers on legacy work</li>
+                        <li class="flex items-start gap-3"><span class="text-accent-500 mt-1">▸</span> An audit, acquisition or major release is on the horizon</li>
                     </ul>
                 </div>
-
-                <div class="mt-auto pt-4 border-t border-charcoal-700">
-                    <div class="text-sm text-charcoal-200 mb-1"><span class="text-charcoal-400">Outcome:</span> Software you can trust again</div>
-                    <div class="text-sm text-charcoal-200 mb-1"><span class="text-charcoal-400">Typical engagements from:</span> £60,000</div>
-                    <div class="text-sm text-charcoal-200"><span class="text-charcoal-400">Duration:</span> 2-6+ months</div>
-                </div>
             </div>
-        </div>
+            <div class="lg:col-span-3 mt-4 border border-rule bg-panel/50 rounded-lg p-6 space-y-4">
+                <div>
+                    <div class="eyebrow text-muted">Duration</div>
+                    <div class="font-mono text-sm text-ink mt-1">2–6+ months</div>
+                </div>
+                <div>
+                    <div class="eyebrow text-muted">From</div>
+                    <div class="font-mono text-lg text-ink mt-1">£60,000</div>
+                </div>
+                <div>
+                    <div class="eyebrow text-muted">Outcome</div>
+                    <div class="text-sm text-ink mt-1 leading-snug">Software you can trust again</div>
+                </div>
+                <%= link_to "Scope an engagement →", contact_path(anchor: "message"), class: "block text-center bg-ink text-paper px-4 py-3 rounded-md text-sm font-medium hover:bg-accent-500 transition-colors mt-2" %>
+            </div>
+        </article>
 
-        <p class="text-center text-charcoal-400 mt-10 sm:mt-12 text-sm sm:text-base">
-            Not every system needs rebuilding. Most need careful stabilisation, clear thinking, and experienced execution.
+    </div>
+</section>
+
+<!-- Principle -->
+<section class="border-t border-rule bg-panel/50">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 py-16 sm:py-20 text-center">
+        <p class="text-2xl sm:text-3xl font-semibold tracking-tightest text-ink leading-tight">
+            &ldquo;Not every system needs rebuilding. Most need careful stabilisation, clear thinking, and experienced execution.&rdquo;
         </p>
     </div>
 </section>

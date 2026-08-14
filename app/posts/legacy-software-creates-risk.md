@@ -4,8 +4,6 @@ date: 2026-01-29
 description: "When software gets in the way, people find workarounds. Those workarounds introduce risk."
 ---
 
-# Legacy software doesn't stop work, it just creates risk
-
 When software gets in the way of day-to-day work, people don’t stop and wait for it to be fixed. They find another way to get the job done.
 
 That’s not people being reckless or ignoring process. It’s just reality. Staff are paid to deliver outcomes, not to protect system architecture.

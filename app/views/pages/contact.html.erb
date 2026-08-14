@@ -1,79 +1,95 @@
-<!-- Page Header -->
-<section class="bg-charcoal-800 py-12 sm:py-16">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">Get in Touch</h1>
-        <p class="text-lg sm:text-xl text-charcoal-200 max-w-3xl">
-            Whether you have a specific project in mind or just want to explore your options, I'm happy to chat. No pitch, no pressure.
-        </p>
+<!-- Page header -->
+<section class="bg-paper border-b border-rule">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-14 sm:pb-20">
+        <div class="max-w-4xl">
+            <div class="eyebrow text-accent-500 mb-6">Get in touch</div>
+            <h1 class="text-4xl sm:text-6xl font-semibold tracking-tightest leading-[1.05] text-ink mb-8">
+                Tell me what&rsquo;s breaking.
+            </h1>
+            <p class="text-lg sm:text-xl text-muted leading-relaxed max-w-2xl">
+                Whether you have a specific project in mind or just want to explore your options, I&rsquo;m happy to chat. No pitch, no pressure &mdash; you&rsquo;ll leave with a clearer picture of your options either way.
+            </p>
+        </div>
     </div>
 </section>
 
-<!-- Contact Options -->
-<section class="py-12 sm:py-16 bg-charcoal-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+<!-- Contact options -->
+<section class="bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
-            <!-- Schedule a Call -->
-            <div id="schedule" class="bg-charcoal-800 border border-charcoal-700 p-6 sm:p-8 rounded-lg">
+
+            <!-- Schedule -->
+            <div id="schedule" class="border border-rule bg-panel/40 rounded-lg p-6 sm:p-10">
                 <div class="mb-6">
-                    <h2 class="text-xl sm:text-2xl font-bold text-white mb-2">Schedule a Call</h2>
-                    <p class="text-charcoal-300 text-sm sm:text-base">
-                        Book a time that works for you. We'll have an honest conversation about your challenges and whether I can help.
-                    </p>
+                    <div class="eyebrow text-accent-500 mb-3">Option 01</div>
+                    <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-ink mb-3">Schedule a call</h2>
+                    <p class="text-muted leading-relaxed">Book a time that works. We&rsquo;ll have an honest conversation about your challenges and whether I can help.</p>
                 </div>
 
-                <!-- Cal.com Embed -->
-                <div id="cal-embed" style="min-height: 500px; overflow: auto;"></div>
+                <div id="cal-embed" class="rounded-md overflow-hidden bg-white border border-rule" style="min-height: 500px;"></div>
             </div>
 
-            <!-- Send a Message -->
-            <div id="message" class="bg-charcoal-800 border border-charcoal-700 p-6 sm:p-8 rounded-lg" data-controller="contact-form">
+            <!-- Message -->
+            <div id="message" class="border border-rule bg-panel/40 rounded-lg p-6 sm:p-10" data-controller="contact-form">
                 <div class="mb-6">
-                    <h2 class="text-xl sm:text-2xl font-bold text-white mb-2">Send a Message</h2>
-                    <p class="text-charcoal-300 text-sm sm:text-base">
-                        Prefer to write? Send me a message and I'll get back to you within a couple of working days.
-                    </p>
+                    <div class="eyebrow text-accent-500 mb-3">Option 02</div>
+                    <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-ink mb-3">Send a message</h2>
+                    <p class="text-muted leading-relaxed">Prefer to write? Send a message and I&rsquo;ll reply within a couple of working days.</p>
                 </div>
 
-                <!-- Formspree Form -->
-                <form action="https://formspree.io/f/xvzzdyed" method="POST" class="space-y-4 sm:space-y-6" data-contact-form-target="form" data-action="submit->contact-form#submit">
+                <form action="https://formspree.io/f/xvzzdyed" method="POST" class="space-y-5" data-contact-form-target="form" data-action="submit->contact-form#submit">
                     <div>
-                        <label for="name" class="block text-sm font-medium text-charcoal-200 mb-2">Name</label>
+                        <label for="name" class="eyebrow text-muted block mb-2">Name</label>
                         <input type="text" name="name" id="name" required
-                               class="w-full px-4 py-3 bg-charcoal-700 border border-charcoal-600 rounded-md text-white placeholder-charcoal-400 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-transparent">
+                               class="w-full px-4 py-3 bg-white border border-rule rounded-md text-ink placeholder-muted focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-accent-500">
                     </div>
 
                     <div>
-                        <label for="email" class="block text-sm font-medium text-charcoal-200 mb-2">Email</label>
+                        <label for="email" class="eyebrow text-muted block mb-2">Email</label>
                         <input type="email" name="email" id="email" required
-                               class="w-full px-4 py-3 bg-charcoal-700 border border-charcoal-600 rounded-md text-white placeholder-charcoal-400 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-transparent">
+                               class="w-full px-4 py-3 bg-white border border-rule rounded-md text-ink placeholder-muted focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-accent-500">
                     </div>
 
                     <div>
-                        <label for="message" class="block text-sm font-medium text-charcoal-200 mb-2">Message</label>
-                        <textarea name="message" id="message" rows="5" required
-                                  class="w-full px-4 py-3 bg-charcoal-700 border border-charcoal-600 rounded-md text-white placeholder-charcoal-400 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-transparent resize-none"></textarea>
+                        <label for="message" class="eyebrow text-muted block mb-2">What&rsquo;s going on</label>
+                        <textarea name="message" id="message" rows="6" required
+                                  class="w-full px-4 py-3 bg-white border border-rule rounded-md text-ink placeholder-muted focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-accent-500 resize-none"
+                                  placeholder="A few sentences on the system, the pain, and what you&rsquo;re hoping to get to."></textarea>
                     </div>
 
                     <button type="submit" data-contact-form-target="submit"
-                            class="w-full bg-accent-600 text-white px-6 py-3 rounded-md text-base font-medium hover:bg-accent-700 transition-colors">
-                        Send Message
+                            class="w-full bg-ink text-paper px-6 py-3.5 rounded-md text-base font-medium hover:bg-accent-500 transition-colors">
+                        Send message
                     </button>
                 </form>
 
-                <!-- Success Message -->
                 <div data-contact-form-target="success" class="hidden text-center py-8">
-                    <div class="text-accent-500 mb-4">
-                        <i class="fa-solid fa-circle-check text-5xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-2">Message Sent</h3>
-                    <p class="text-charcoal-300">Thanks for reaching out. I'll get back to you within a couple of working days.</p>
+                    <div class="stat-num text-4xl text-accent-500 mb-3">✓</div>
+                    <h3 class="text-xl font-semibold text-ink mb-2">Message sent</h3>
+                    <p class="text-muted">Thanks for reaching out. I&rsquo;ll get back to you within a couple of working days.</p>
                 </div>
+            </div>
+
+        </div>
+
+        <div class="mt-16 sm:mt-20 pt-10 border-t border-rule grid grid-cols-1 sm:grid-cols-3 gap-8">
+            <div>
+                <div class="eyebrow text-muted mb-2">Email</div>
+                <a href="mailto:hello@phoenixsoftware.dev" class="font-mono text-sm text-ink hover:text-accent-500 transition-colors">hello@phoenixsoftware.dev</a>
+            </div>
+            <div>
+                <div class="eyebrow text-muted mb-2">Based in</div>
+                <div class="text-ink">Edinburgh, UK</div>
+            </div>
+            <div>
+                <div class="eyebrow text-muted mb-2">Working</div>
+                <div class="text-ink">Remote, UK &amp; EU time zones</div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Cal.com Script -->
+<!-- Cal.com -->
 <script type="text/javascript">
   (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; typeof namespace === "string" ? (cal.ns[namespace] = api) && p(api, ar) : p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
   Cal("init", {origin:"https://cal.com"});
@@ -81,7 +97,7 @@
     elementOrSelector: "#cal-embed",
     calLink: "harry-boyes-xh2xgr/30min",
     config: {
-      theme: "dark"
+      theme: "light"
     }
   });
 </script>

@@ -1,22 +1,39 @@
-<!-- Footer -->
-<footer id="footer" class="bg-charcoal-900 py-8 sm:py-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="flex items-center space-x-2 text-lg sm:text-xl font-semibold text-white">
-                <img src="/apple-touch-icon.png" alt="Phoenix Software" class="w-12 h-12">
-                <span>Phoenix Software</span>
+<footer id="footer" class="border-t border-rule bg-paper mt-auto">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-10 sm:py-14">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 sm:gap-12">
+            <div>
+                <%= link_to root_path, class: "flex items-center gap-2.5 text-ink" do %>
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-ink text-paper font-mono text-sm font-semibold">P</span>
+                    <span class="font-semibold tracking-tight">Phoenix Software</span>
+                <% end %>
+                <p class="text-muted text-sm mt-4 leading-relaxed max-w-xs">
+                    Independent engineering consultancy for fragile legacy systems. Based in Edinburgh, working remotely.
+                </p>
             </div>
-            <div class="flex items-center space-x-4">
-                <%= link_to "https://www.linkedin.com/in/harry-boyes-01729128/", class: "text-charcoal-400 hover:text-white transition-colors", target: "_blank", rel: "noopener noreferrer" do %>
-                    <i class="fa-brands fa-linkedin text-lg sm:text-xl"></i>
-                <% end %>
-                <%= link_to "https://www.upwork.com/freelancers/~01d8a987282e2cbad1?viewMode=1&s=1110580755107926016", class: "text-charcoal-400 hover:text-white transition-colors", target: "_blank", rel: "noopener noreferrer" do %>
-                    <i class="fa-brands fa-upwork text-lg sm:text-xl"></i>
-                <% end %>
+
+            <div>
+                <div class="eyebrow text-muted mb-3">Sitemap</div>
+                <ul class="space-y-2 text-sm">
+                    <li><%= link_to "Services", services_path, class: "text-ink hover:text-accent-500 transition-colors" %></li>
+                    <li><%= link_to "Case studies", case_studies_path, class: "text-ink hover:text-accent-500 transition-colors" %></li>
+                    <li><%= link_to "Writing", posts_path, class: "text-ink hover:text-accent-500 transition-colors" %></li>
+                    <li><%= link_to "Book a call", contact_path, class: "text-ink hover:text-accent-500 transition-colors" %></li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="eyebrow text-muted mb-3">Elsewhere</div>
+                <ul class="space-y-2 text-sm">
+                    <li><%= link_to "LinkedIn", "https://www.linkedin.com/in/harry-boyes-01729128/", class: "text-ink hover:text-accent-500 transition-colors", target: "_blank", rel: "noopener noreferrer" %></li>
+                    <li><%= link_to "Upwork", "https://www.upwork.com/freelancers/~01d8a987282e2cbad1?viewMode=1&s=1110580755107926016", class: "text-ink hover:text-accent-500 transition-colors", target: "_blank", rel: "noopener noreferrer" %></li>
+                    <li><%= link_to "hello@phoenixsoftware.dev", "mailto:hello@phoenixsoftware.dev", class: "text-ink hover:text-accent-500 transition-colors font-mono text-xs" %></li>
+                </ul>
             </div>
         </div>
-        <div class="border-t border-charcoal-700 mt-6 sm:mt-8 pt-6 sm:pt-8 text-center">
-            <p class="text-charcoal-400 text-sm sm:text-base">&copy; <%= Date.current.year %> Phoenix Software. Building reliable software solutions.</p>
+
+        <div class="mt-10 sm:mt-14 pt-6 border-t border-rule flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+            <p class="text-muted text-xs font-mono">&copy; <%= Date.current.year %> Phoenix Software Ltd.</p>
+            <p class="text-muted text-xs font-mono">Built in Rails · No trackers</p>
         </div>
     </div>
 </footer>

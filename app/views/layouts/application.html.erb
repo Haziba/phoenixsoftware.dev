@@ -1,32 +1,27 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title><%= content_for(:title) || "Phoenix Software" %></title>
+    <title><%= content_for(:title) || "Phoenix Software — Legacy system rescue & modernisation" %></title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="application-name" content="Phoenix Software">
     <meta name="mobile-web-app-capable" content="yes">
+    <meta name="description" content="Harry Boyes — 15+ years rescuing fragile production systems. Rails, C#, Node. Legacy stabilisation, incremental modernisation, zero-rewrite migrations.">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
 
     <%= yield :head %>
-
-    <%# Enable PWA manifest for installable apps (make sure to enable in config/routes.rb too!) %>
-    <%#= tag.link rel: "manifest", href: pwa_manifest_path(format: :json) %>
 
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script>window.FontAwesomeConfig = { autoReplaceSvg: 'nest' };</script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <!-- Google Fonts - Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
@@ -35,34 +30,25 @@
         theme: {
           extend: {
             fontFamily: {
-              sans: ['Inter', 'sans-serif']
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'ui-monospace', 'monospace']
             },
             colors: {
-              charcoal: {
-                50: '#f6f6f6',
-                100: '#e7e7e7',
-                200: '#d1d1d1',
-                300: '#b0b0b0',
-                400: '#888888',
-                500: '#6d6d6d',
-                600: '#5d5d5d',
-                700: '#4f4f4f',
-                800: '#454545',
-                900: '#3d3d3d',
-                950: '#262626'
-              },
+              paper:  '#fafaf7',
+              ink:    '#111111',
+              muted:  '#5a5a58',
+              rule:   '#e6e4dd',
+              panel:  '#f2f0e9',
               accent: {
-                50: '#fef2f2',
-                100: '#fee2e2',
-                200: '#fecaca',
-                300: '#fca5a5',
-                400: '#f87171',
-                500: '#ef4444',
-                600: '#dc2626',
-                700: '#b91c1c',
-                800: '#991b1b',
-                900: '#7f1d1d'
+                50:  '#fff7ed',
+                100: '#ffedd5',
+                500: '#c2410c',
+                600: '#9a3412',
+                700: '#7c2d12'
               }
+            },
+            letterSpacing: {
+              tightest: '-0.035em'
             }
           }
         }
@@ -70,13 +56,19 @@
     </script>
 
     <style>
-      ::-webkit-scrollbar { display: none; }
+      html { scroll-behavior: smooth; }
+      body { font-feature-settings: "ss01","cv11","calt"; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+      h1, h2 { text-wrap: balance; }
+      .eyebrow { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; }
+      .stat-num { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+      .rule-t { border-top: 1px solid #e6e4dd; }
+      .link-underline { background-image: linear-gradient(#c2410c,#c2410c); background-size: 100% 1px; background-repeat: no-repeat; background-position: 0 100%; }
     </style>
 
     <%= javascript_importmap_tags %>
   </head>
 
-  <body class="bg-charcoal-50 text-charcoal-900 font-sans min-h-screen flex flex-col">
+  <body class="bg-paper text-ink font-sans min-h-screen flex flex-col antialiased">
     <%= render "layouts/header" %>
     <main class="flex-grow flex flex-col">
       <%= yield %>

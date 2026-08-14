@@ -1,36 +1,33 @@
-<!-- Header -->
-<div data-controller="mobile-menu" class="relative z-50">
-    <header id="header" class="bg-charcoal-900 border-b border-charcoal-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-8 py-4 sm:py-6">
+<div data-controller="mobile-menu" class="relative z-50 bg-paper">
+    <header id="header" class="border-b border-rule">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-5">
             <nav class="flex items-center justify-between">
-                <%= link_to root_path, class: "flex items-center space-x-2 text-lg sm:text-xl font-semibold text-white" do %>
-                    <img src="/apple-touch-icon.png" alt="Phoenix Software" class="w-12 h-12">
-                    <span>Phoenix Software</span>
+                <%= link_to root_path, class: "flex items-center gap-2.5 text-ink" do %>
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-ink text-paper font-mono text-sm font-semibold">P</span>
+                    <span class="font-semibold tracking-tight">Phoenix Software</span>
                 <% end %>
-                <!-- Desktop nav -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <%= link_to "Home", root_path, class: "#{current_page?(root_path) ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors" %>
-                    <%= link_to "Case Studies", case_studies_path, class: "#{current_page?(case_studies_path) ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors" %>
-                    <%= link_to "Services", services_path, class: "#{current_page?(services_path) ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors" %>
-                    <%= link_to "Posts", posts_path, class: "#{current_page?(posts_path) || request.path.start_with?('/posts') ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors" %>
-                    <%= link_to "Get in Touch", contact_path, class: "bg-accent-600 text-white px-6 py-2 rounded-md hover:bg-accent-700 transition-colors" %>
+
+                <div class="hidden md:flex items-center gap-8">
+                    <%= link_to "Services", services_path, class: "text-sm #{current_page?(services_path) ? 'text-ink' : 'text-muted hover:text-ink'} transition-colors" %>
+                    <%= link_to "Case studies", case_studies_path, class: "text-sm #{current_page?(case_studies_path) ? 'text-ink' : 'text-muted hover:text-ink'} transition-colors" %>
+                    <%= link_to "Writing", posts_path, class: "text-sm #{current_page?(posts_path) || request.path.start_with?('/posts') ? 'text-ink' : 'text-muted hover:text-ink'} transition-colors" %>
+                    <%= link_to "Book a call", contact_path, class: "text-sm font-medium bg-ink text-paper px-4 py-2 rounded-md hover:bg-accent-500 transition-colors" %>
                 </div>
-                <!-- Mobile hamburger button -->
-                <button class="md:hidden text-white p-2" data-action="click->mobile-menu#toggle" aria-label="Toggle menu">
-                    <i class="fa-solid fa-bars text-xl" data-mobile-menu-target="openIcon"></i>
-                    <i class="fa-solid fa-xmark text-xl hidden" data-mobile-menu-target="closeIcon"></i>
+
+                <button class="md:hidden text-ink p-2 -mr-2" data-action="click->mobile-menu#toggle" aria-label="Toggle menu">
+                    <svg data-mobile-menu-target="openIcon" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M3 12h18M3 18h18"/></svg>
+                    <svg data-mobile-menu-target="closeIcon" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18"/></svg>
                 </button>
             </nav>
         </div>
     </header>
-    <!-- Mobile menu dropdown -->
-    <div class="hidden md:hidden absolute left-0 right-0 bg-charcoal-900 border-b border-charcoal-800 shadow-lg" data-mobile-menu-target="menu">
-        <div class="max-w-7xl mx-auto px-4 py-4 space-y-3">
-            <%= link_to "Home", root_path, class: "block py-2 #{current_page?(root_path) ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors", data: { action: "click->mobile-menu#close" } %>
-            <%= link_to "Case Studies", case_studies_path, class: "block py-2 #{current_page?(case_studies_path) ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors", data: { action: "click->mobile-menu#close" } %>
-            <%= link_to "Services", services_path, class: "block py-2 #{current_page?(services_path) ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors", data: { action: "click->mobile-menu#close" } %>
-            <%= link_to "Posts", posts_path, class: "block py-2 #{current_page?(posts_path) || request.path.start_with?('/posts') ? 'text-white' : 'text-charcoal-300 hover:text-white'} transition-colors", data: { action: "click->mobile-menu#close" } %>
-            <%= link_to "Get in Touch", contact_path, class: "block py-2 text-accent-500 hover:text-accent-400 transition-colors", data: { action: "click->mobile-menu#close" } %>
+
+    <div class="hidden md:hidden absolute left-0 right-0 bg-paper border-b border-rule shadow-sm" data-mobile-menu-target="menu">
+        <div class="max-w-6xl mx-auto px-5 py-3 flex flex-col">
+            <%= link_to "Services", services_path, class: "py-2.5 text-ink", data: { action: "click->mobile-menu#close" } %>
+            <%= link_to "Case studies", case_studies_path, class: "py-2.5 text-ink", data: { action: "click->mobile-menu#close" } %>
+            <%= link_to "Writing", posts_path, class: "py-2.5 text-ink", data: { action: "click->mobile-menu#close" } %>
+            <%= link_to "Book a call", contact_path, class: "py-2.5 font-medium text-accent-500", data: { action: "click->mobile-menu#close" } %>
         </div>
     </div>
 </div>

@@ -1,88 +1,161 @@
-<!-- Hero Section -->
-<section id="hero" class="bg-charcoal-800 min-h-[500px] lg:min-h-[600px] flex items-center py-12 lg:py-0">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
-        <div>
-            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight mb-4 sm:mb-6">
-                <span class="whitespace-nowrap">Untangle legacy systems.</span><br />Reduce risk.<br />Regain confidence.
+<!-- Hero -->
+<section id="hero" class="bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-16 sm:pb-24">
+        <div class="max-w-4xl">
+            <div class="eyebrow text-accent-500 mb-6">Legacy system rescue · Est. 2010</div>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tightest leading-[1.02] text-ink mb-8">
+                When your production system is one deploy from an incident.
             </h1>
-            <p class="text-charcoal-400 mb-6 sm:mb-8 text-sm">
-                15+ years delivering production systems across mixed technology stacks, including Ruby on Rails, C#, and Node.js.
+            <p class="text-lg sm:text-xl text-muted leading-relaxed max-w-2xl mb-10">
+                I&rsquo;m Harry Boyes. For fifteen years I&rsquo;ve been called into fragile Rails, C# and Node codebases to stop the bleeding, then modernise them incrementally &mdash; without the rewrites that usually make things worse.
             </p>
-            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-                <%= link_to "View Case Studies", "#featured-case-study", class: "bg-accent-600 text-white px-6 sm:px-8 py-3 rounded-md text-base sm:text-lg font-medium hover:bg-accent-700 transition-colors" %>
-                <%= link_to services_path, class: "text-charcoal-200 hover:text-white font-medium text-base sm:text-lg transition-colors" do %>
-                    Explore Services <i class="fa-solid fa-arrow-right ml-2"></i>
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
+                <%= link_to contact_path, class: "inline-flex items-center gap-2 bg-ink text-paper px-6 py-3.5 rounded-md text-base font-medium hover:bg-accent-500 transition-colors" do %>
+                    Book a triage call
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+                <% end %>
+                <%= link_to case_studies_path, class: "inline-flex items-center gap-2 text-ink font-medium text-base hover:text-accent-500 transition-colors" do %>
+                    See what I&rsquo;ve shipped
+                    <span class="font-mono text-sm text-muted">→</span>
                 <% end %>
             </div>
         </div>
-        <div class="hidden lg:flex justify-center">
-            <div class="w-96 h-96 bg-charcoal-700 border border-charcoal-600 rounded-2xl flex items-center justify-center">
-                <%= image_tag "hero-image.png", class: "w-full h-full object-cover rounded-2xl" %>
-            </div>
-        </div>
     </div>
-</section>
 
-<!-- Positioning -->
-<section id="positioning" class="py-12 sm:py-16 bg-charcoal-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="max-w-3xl">
-            <p class="text-white font-medium mb-6 text-base sm:text-lg leading-relaxed">
-                When software become fragile, progress slows and risk builds up.
-            </p>
-            <p class="text-charcoal-200 mb-6 text-base sm:text-lg leading-relaxed">
-                I work with teams to stabilise unreliable legacy systems, reduce technical debt, and bring systems up to modern security and performance standards.
-            </p>
-            <p class="text-charcoal-200 text-base sm:text-lg leading-relaxed">
-                You get predictable behaviour in production, smoother more frequent releases, and a platform that's easier to maintain and evolve over time.
-            </p>
-        </div>
-    </div>
-</section>
-
-<!-- Featured Case Study -->
-<section id="featured-case-study" class="py-12 sm:py-20 bg-charcoal-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+    <!-- Credibility stat strip -->
+    <div class="border-t border-b border-rule bg-panel/60">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 sm:py-10 grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-10">
             <div>
-                <div class="text-accent-500 font-medium mb-2 text-sm sm:text-base">FEATURED CASE STUDY</div>
-                <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4 sm:mb-6">
-                    Hydro International - Internal Systems Modernisation
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">15<span class="text-accent-500">+</span></div>
+                <div class="eyebrow text-muted mt-2">Years in production</div>
+            </div>
+            <div>
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">4<span class="text-accent-500">×</span></div>
+                <div class="eyebrow text-muted mt-2">Legacy platforms rescued</div>
+            </div>
+            <div>
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">30<span class="text-muted text-2xl">min</span></div>
+                <div class="eyebrow text-muted mt-2">To migrate millions of assets</div>
+            </div>
+            <div>
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">0</div>
+                <div class="eyebrow text-muted mt-2">Rewrites required</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Client strip -->
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 sm:py-10">
+        <div class="eyebrow text-muted mb-5">Selected work</div>
+        <div class="flex flex-wrap items-center gap-x-10 gap-y-4">
+            <span class="text-ink font-semibold tracking-tight text-lg">Hydro International</span>
+            <span class="text-muted">·</span>
+            <span class="text-ink font-semibold tracking-tight text-lg">Matalan</span>
+            <span class="text-muted">·</span>
+            <span class="text-ink font-semibold tracking-tight text-lg">Rent to Own</span>
+            <span class="text-muted">·</span>
+            <span class="text-ink font-semibold tracking-tight text-lg">ActionPark</span>
+        </div>
+    </div>
+</section>
+
+<!-- The problem -->
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+        <div class="lg:col-span-4">
+            <div class="eyebrow text-accent-500 mb-4">The problem</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
+                Fragile software quietly becomes a business problem.
+            </h2>
+        </div>
+        <div class="lg:col-span-8 space-y-6 text-lg text-ink/85 leading-relaxed">
+            <p>
+                Every release feels risky. Small changes cause outsized incidents. Your best engineers spend more time firefighting than shipping. The security audit is coming and nobody wants to open the CVE list.
+            </p>
+            <p>
+                The instinct is to rewrite. It&rsquo;s almost always the wrong move. Rewrites take twice as long as planned, ship without the edge cases the old system quietly handled, and leave the business flying blind during the transition.
+            </p>
+            <p>
+                There is a calmer, cheaper path: stabilise first, then modernise in place, one seam at a time.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Approach -->
+<section class="border-t border-rule bg-panel/50">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="max-w-3xl mb-12 sm:mb-16">
+            <div class="eyebrow text-accent-500 mb-4">How I work</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
+                Incremental. Risk-aware. Boring on purpose.
+            </h2>
+        </div>
+        <ol class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">01</div>
+                <h3 class="font-semibold text-ink mb-2">Stabilise</h3>
+                <p class="text-muted text-sm leading-relaxed">Fix the loudest reliability, security and performance issues so the system stops burning attention.</p>
+            </li>
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">02</div>
+                <h3 class="font-semibold text-ink mb-2">Understand</h3>
+                <p class="text-muted text-sm leading-relaxed">Map the actual behaviour of the system &mdash; not the intended behaviour. Document seams, coupling and risk.</p>
+            </li>
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">03</div>
+                <h3 class="font-semibold text-ink mb-2">Contain</h3>
+                <p class="text-muted text-sm leading-relaxed">Add the tests, telemetry and safety nets that make change reversible. Nothing modernises without them.</p>
+            </li>
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">04</div>
+                <h3 class="font-semibold text-ink mb-2">Modernise</h3>
+                <p class="text-muted text-sm leading-relaxed">Replace old code in small, verifiable steps using strangler-fig patterns. Never a big-bang cutover.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- Featured case study -->
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+            <div class="lg:col-span-5">
+                <div class="eyebrow text-accent-500 mb-4">Featured case study</div>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight mb-6">
+                    Matalan &mdash; a 36-hour migration, in 30 minutes.
                 </h2>
-                <p class="text-base sm:text-lg text-charcoal-200 mb-4 sm:mb-6 leading-relaxed">
-                    Brought in to modernise Hydro International's internal project tracking systems ahead of a security audit. The platform consisted of a classic ASP application alongside an ageing Ruby on Rails system with growing operational risk.
+                <p class="text-muted leading-relaxed mb-8">
+                    Millions of images. A one-shot upload window with no rollback. I rebuilt it as a distributed ETL pipeline with idempotent checkpoints, running in parallel across small services.
                 </p>
-                <div class="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
-                    <div class="flex items-center">
-                        <i class="fa-solid fa-shield-halved text-accent-500 mr-3 shrink-0"></i>
-                        <span class="text-charcoal-200 text-sm sm:text-base">Legacy stabilisation ahead of security audit</span>
-                    </div>
-                    <div class="flex items-center">
-                        <i class="fa-solid fa-code-branch text-accent-500 mr-3 shrink-0"></i>
-                        <span class="text-charcoal-200 text-sm sm:text-base">Strangler-fig migration pattern</span>
-                    </div>
-                    <div class="flex items-center">
-                        <i class="fa-solid fa-layer-group text-accent-500 mr-3 shrink-0"></i>
-                        <span class="text-charcoal-200 text-sm sm:text-base">Platform consolidation across multiple technologies</span>
-                    </div>
-                </div>
-                <%= link_to case_studies_path, class: "inline-flex items-center text-accent-500 hover:text-accent-400 font-medium" do %>
-                    View all case studies <i class="fa-solid fa-arrow-right ml-2"></i>
+                <%= link_to case_studies_path(anchor: "matalan"), class: "inline-flex items-center gap-2 text-ink font-medium hover:text-accent-500 transition-colors" do %>
+                    Read the full write-up
+                    <span class="font-mono text-sm">→</span>
                 <% end %>
             </div>
-            <div class="bg-charcoal-700 border border-charcoal-600 p-6 sm:p-8 rounded-lg">
-                <div class="space-y-4 sm:space-y-6">
-                    <div class="border-l-4 border-accent-600 pl-4">
-                        <div class="text-sm text-charcoal-400 mb-1">THE CHALLENGE</div>
-                        <div class="text-charcoal-100 text-sm sm:text-base">Years of accumulated technical debt, fragile behaviour, and security concerns made a direct rewrite risky</div>
+            <div class="lg:col-span-7 border border-rule bg-panel/50 p-8 sm:p-10 rounded-lg">
+                <div class="space-y-8">
+                    <div>
+                        <div class="stat-num text-5xl sm:text-6xl font-semibold text-ink leading-none">30<span class="text-accent-500 text-3xl align-top ml-1">min</span></div>
+                        <div class="text-muted text-sm mt-2">to migrate the full asset repository (down from 36 hours)</div>
                     </div>
-                    <div class="border-l-4 border-charcoal-600 pl-4">
-                        <div class="text-sm text-charcoal-400 mb-1">THE APPROACH</div>
-                        <div class="text-charcoal-100 text-sm sm:text-base">Stabilised key issues first, then introduced a new application in parallel using a strangler-fig approach</div>
+                    <div class="border-t border-rule pt-6 grid grid-cols-2 gap-6">
+                        <div>
+                            <div class="stat-num text-2xl font-semibold text-ink">72×</div>
+                            <div class="text-muted text-xs mt-1">faster than the original plan</div>
+                        </div>
+                        <div>
+                            <div class="stat-num text-2xl font-semibold text-ink">0</div>
+                            <div class="text-muted text-xs mt-1">rollbacks required</div>
+                        </div>
                     </div>
-                    <div class="border-l-4 border-charcoal-600 pl-4">
-                        <div class="text-sm text-charcoal-400 mb-1">THE OUTCOME</div>
-                        <div class="text-charcoal-100 text-sm sm:text-base">A smooth migration with minimal disruption that met audit requirements</div>
+                    <div class="border-t border-rule pt-6">
+                        <div class="eyebrow text-muted mb-3">Capabilities</div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="font-mono text-xs bg-white border border-rule text-ink px-2.5 py-1 rounded">Distributed ETL</span>
+                            <span class="font-mono text-xs bg-white border border-rule text-ink px-2.5 py-1 rounded">Idempotent design</span>
+                            <span class="font-mono text-xs bg-white border border-rule text-ink px-2.5 py-1 rounded">Risk reduction</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -90,54 +163,98 @@
     </div>
 </section>
 
-<!-- How I Work Section -->
-<section id="how-i-work" class="py-12 sm:py-20 bg-charcoal-900">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="max-w-3xl">
-            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">How I Work</h2>
-            <p class="text-charcoal-200 mb-6 text-base sm:text-lg">
-                My approach is deliberately incremental and risk-aware:
-            </p>
-            <ul class="space-y-3 mb-6">
-                <li class="flex items-start text-charcoal-200 text-sm sm:text-base">
-                    <i class="fa-solid fa-check text-accent-500 mr-3 mt-1 shrink-0"></i>
-                    Stabilise existing systems and address reliability issues
-                </li>
-                <li class="flex items-start text-charcoal-200 text-sm sm:text-base">
-                    <i class="fa-solid fa-check text-accent-500 mr-3 mt-1 shrink-0"></i>
-                    Understand the system and identify security and performance issues
-                </li>
-                <li class="flex items-start text-charcoal-200 text-sm sm:text-base">
-                    <i class="fa-solid fa-check text-accent-500 mr-3 mt-1 shrink-0"></i>
-                    Build out a robust test suite to ensure the system is reliable
-                </li>
-                <li class="flex items-start text-charcoal-200 text-sm sm:text-base">
-                    <i class="fa-solid fa-check text-accent-500 mr-3 mt-1 shrink-0"></i>
-                    Modernise gradually without disrupting users
-                </li>
-                <li class="flex items-start text-charcoal-200 text-sm sm:text-base">
-                    <i class="fa-solid fa-check text-accent-500 mr-3 mt-1 shrink-0"></i>
-                    Hand over a secure, performant, and maintainable system
-                </li>
-            </ul>
-            <p class="text-charcoal-400 text-sm sm:text-base">
-                This method prioritises continuity, clarity, and long-term sustainability over short-term rewrites.
-            </p>
+<!-- Services teaser -->
+<section class="border-t border-rule bg-ink text-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="max-w-3xl mb-12 sm:mb-16">
+            <div class="eyebrow text-accent-500 mb-4">Ways to work together</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest leading-tight">
+                Three engagements. Start wherever the risk is highest.
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-white/10 border border-white/10 rounded-lg overflow-hidden">
+            <div class="bg-ink p-8 sm:p-10 flex flex-col">
+                <div class="flex items-baseline justify-between mb-3">
+                    <div class="eyebrow text-accent-500">01 &middot; Triage</div>
+                    <div class="font-mono text-xs text-white/60">Free</div>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Legacy system triage call</h3>
+                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">A 60&ndash;90 minute call. Walk through the system, the pain, and whether it&rsquo;s worth fixing. You leave with a clear read on risk and options.</p>
+                <%= link_to "Book a call →", contact_path, class: "font-mono text-sm text-accent-500 hover:text-accent-100 transition-colors" %>
+            </div>
+
+            <div class="bg-ink p-8 sm:p-10 flex flex-col relative">
+                <div class="absolute top-0 right-0 bg-accent-500 text-paper eyebrow px-3 py-1">Most common</div>
+                <div class="flex items-baseline justify-between mb-3">
+                    <div class="eyebrow text-accent-500">02 &middot; Assessment</div>
+                    <div class="font-mono text-xs text-white/60">from £15,000</div>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Assessment & migration plan</h3>
+                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">Two to four weeks. I get properly inside the system and produce a pragmatic plan to modernise it &mdash; with cost, sequencing and risk called out.</p>
+                <%= link_to "See what's included →", services_path(anchor: "service-assessment"), class: "font-mono text-sm text-accent-500 hover:text-accent-100 transition-colors" %>
+            </div>
+
+            <div class="bg-ink p-8 sm:p-10 flex flex-col">
+                <div class="flex items-baseline justify-between mb-3">
+                    <div class="eyebrow text-accent-500">03 &middot; Delivery</div>
+                    <div class="font-mono text-xs text-white/60">from £60,000</div>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Migration & modernisation</h3>
+                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">Two to six months, longer if it needs it. I take the problem off your plate and ship a system you can trust again.</p>
+                <%= link_to "See engagement details →", services_path(anchor: "service-delivery"), class: "font-mono text-sm text-accent-500 hover:text-accent-100 transition-colors" %>
+            </div>
         </div>
     </div>
 </section>
 
-<!-- Technology Experience -->
-<section id="technology" class="py-12 sm:py-16 bg-charcoal-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-8">
-        <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-xl sm:text-2xl font-bold text-white mb-4">Technology Experience</h2>
-            <p class="text-charcoal-200 mb-4 text-sm sm:text-base">
-                I primarily work with Ruby on Rails, Hotwire, React, React Native, C#, and Node.js, and have delivered systems across AWS, GCP, and Azure. I've worked with relational and non-relational databases including PostgreSQL, MySQL, SQL Server, MongoDB, and DynamoDB.
-            </p>
+<!-- Writing -->
+<% if @latest_posts.any? %>
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="flex items-end justify-between mb-10 sm:mb-14">
+            <div>
+                <div class="eyebrow text-accent-500 mb-4">Writing</div>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
+                    Notes from the field.
+                </h2>
+            </div>
+            <%= link_to posts_path, class: "hidden sm:inline-flex items-center gap-2 text-ink font-medium hover:text-accent-500 transition-colors" do %>
+                All writing
+                <span class="font-mono text-sm">→</span>
+            <% end %>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+            <% @latest_posts.each do |post| %>
+                <%= link_to post_path(slug: post.slug), class: "group block border-t border-ink pt-6" do %>
+                    <time class="stat-num text-xs text-muted"><%= post.date.strftime("%Y.%m.%d") %></time>
+                    <h3 class="text-xl sm:text-2xl font-semibold tracking-tight text-ink mt-3 mb-3 group-hover:text-accent-500 transition-colors leading-snug"><%= post.title %></h3>
+                    <% if post.description.present? %>
+                        <p class="text-muted leading-relaxed"><%= post.description %></p>
+                    <% end %>
+                    <span class="inline-flex items-center gap-2 mt-5 font-mono text-xs text-accent-500">READ ESSAY <span>→</span></span>
+                <% end %>
+            <% end %>
+        </div>
+    </div>
+</section>
+<% end %>
+
+<!-- Technology row -->
+<section class="border-t border-rule bg-panel/50">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="md:col-span-1">
+                <div class="eyebrow text-accent-500 mb-3">Stack</div>
+                <h3 class="text-xl font-semibold tracking-tight text-ink leading-snug">Fluent across the parts of the stack that break under pressure.</h3>
+            </div>
+            <div class="md:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-3 self-center">
+                <% %w[Ruby\ on\ Rails Hotwire React React\ Native C# .NET Node.js PostgreSQL MySQL SQL\ Server MongoDB DynamoDB AWS GCP Azure].each do |t| %>
+                    <div class="font-mono text-sm text-ink"><%= t %></div>
+                <% end %>
+            </div>
         </div>
     </div>
 </section>
 
 <%= render "pages/cta" %>
-

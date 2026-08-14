@@ -1,28 +1,39 @@
-<!-- Post Header -->
-<section class="bg-charcoal-800 py-12 sm:py-16">
-    <div class="max-w-4xl mx-auto px-4 sm:px-8">
-        <%= link_to "← Back to Posts", posts_path, class: "text-accent-500 hover:text-accent-400 text-sm mb-6 inline-block" %>
-        <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4"><%= @post.title %></h1>
-        <time class="text-charcoal-400"><%= @post.date.strftime("%B %-d, %Y") %></time>
+<!-- Post header -->
+<section class="bg-paper border-b border-rule">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-12 sm:pb-16">
+        <%= link_to posts_path, class: "inline-flex items-center gap-2 font-mono text-xs text-muted hover:text-accent-500 transition-colors uppercase tracking-wider mb-8" do %>
+            <span>←</span> All writing
+        <% end %>
+        <div class="eyebrow text-accent-500 mb-4">Essay</div>
+        <h1 class="text-3xl sm:text-5xl font-semibold tracking-tightest text-ink leading-[1.08] mb-6"><%= @post.title %></h1>
+        <div class="flex items-center gap-4 text-sm">
+            <time class="stat-num text-muted"><%= @post.date.strftime("%B %-d, %Y") %></time>
+            <span class="text-rule">·</span>
+            <span class="text-muted">Harry Boyes</span>
+        </div>
     </div>
 </section>
 
-<!-- Post Content -->
-<section class="py-12 sm:py-16 bg-charcoal-900">
-    <div class="max-w-4xl mx-auto px-4 sm:px-8">
-        <article class="prose prose-invert prose-lg max-w-none
-            prose-headings:text-white prose-headings:font-semibold
-            prose-h2:text-2xl prose-h2:mt-10 prose-h2:mb-4
-            prose-h3:text-xl prose-h3:mt-8 prose-h3:mb-3
-            prose-p:text-charcoal-200 prose-p:leading-relaxed prose-p:mb-6
-            prose-a:text-accent-500 prose-a:no-underline hover:prose-a:text-accent-400
-            prose-strong:text-white
-            prose-code:text-accent-400 prose-code:bg-charcoal-800 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:text-sm prose-code:before:content-none prose-code:after:content-none
-            prose-pre:bg-charcoal-800 prose-pre:border prose-pre:border-charcoal-700 prose-pre:rounded-lg
-            prose-blockquote:border-accent-500 prose-blockquote:text-charcoal-300 prose-blockquote:italic
-            prose-ul:text-charcoal-200 prose-ol:text-charcoal-200
-            prose-li:marker:text-accent-500">
+<!-- Content -->
+<section class="bg-paper">
+    <div class="max-w-3xl mx-auto px-5 sm:px-8 py-12 sm:py-16">
+        <article class="prose prose-lg max-w-none
+            prose-headings:text-ink prose-headings:font-semibold prose-headings:tracking-tight
+            prose-h2:text-2xl sm:prose-h2:text-3xl prose-h2:mt-14 prose-h2:mb-5
+            prose-h3:text-xl prose-h3:mt-10 prose-h3:mb-3
+            prose-p:text-ink/85 prose-p:leading-[1.75] prose-p:mb-6
+            prose-a:text-accent-500 prose-a:no-underline hover:prose-a:text-accent-600 hover:prose-a:underline
+            prose-strong:text-ink prose-strong:font-semibold
+            prose-code:font-mono prose-code:text-accent-600 prose-code:bg-panel prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:text-sm prose-code:before:content-none prose-code:after:content-none prose-code:font-normal
+            prose-pre:bg-ink prose-pre:text-paper prose-pre:border prose-pre:border-ink prose-pre:rounded-lg
+            prose-blockquote:border-accent-500 prose-blockquote:text-muted prose-blockquote:not-italic prose-blockquote:font-normal
+            prose-img:rounded-lg prose-img:border prose-img:border-rule
+            prose-ul:text-ink/85 prose-ol:text-ink/85 prose-li:my-1
+            prose-li:marker:text-accent-500
+            prose-hr:border-rule">
             <%= @post.content %>
         </article>
     </div>
 </section>
+
+<%= render "pages/cta" %>
