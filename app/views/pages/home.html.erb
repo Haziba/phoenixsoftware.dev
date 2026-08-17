@@ -2,12 +2,12 @@
 <section id="hero" class="bg-paper">
     <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-16 sm:pb-24">
         <div class="max-w-4xl">
-            <div class="eyebrow text-accent-500 mb-6">Legacy system rescue · Est. 2010</div>
+            <div class="eyebrow text-accent-500 mb-6">Independent engineering · Est. 2010</div>
             <h1 class="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tightest leading-[1.02] text-ink mb-8">
                 When your production system is one deploy from an incident.
             </h1>
             <p class="text-lg sm:text-xl text-muted leading-relaxed max-w-2xl mb-10">
-                I&rsquo;m Harry Boyes. For fifteen years I&rsquo;ve been called into fragile Rails, C# and Node codebases to stop the bleeding, then modernise them incrementally &mdash; without the rewrites that usually make things worse.
+                I&rsquo;m Harry Boyes. For fifteen years I&rsquo;ve been called into fragile Rails, C# and Node codebases to stop the bleeding, then modernise them incrementally, without the rewrites that usually make things worse.
             </p>
             <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
                 <%= link_to contact_path, class: "inline-flex items-center gap-2 bg-ink text-paper px-6 py-3.5 rounded-md text-base font-medium hover:bg-accent-500 transition-colors" do %>
@@ -100,7 +100,7 @@
             <li class="border-t-2 border-ink pt-5">
                 <div class="stat-num text-sm text-muted mb-3">02</div>
                 <h3 class="font-semibold text-ink mb-2">Understand</h3>
-                <p class="text-muted text-sm leading-relaxed">Map the actual behaviour of the system &mdash; not the intended behaviour. Document seams, coupling and risk.</p>
+                <p class="text-muted text-sm leading-relaxed">Map the actual behaviour of the system, not the intended behaviour. Document seams, coupling and risk.</p>
             </li>
             <li class="border-t-2 border-ink pt-5">
                 <div class="stat-num text-sm text-muted mb-3">03</div>
@@ -123,7 +123,7 @@
             <div class="lg:col-span-5">
                 <div class="eyebrow text-accent-500 mb-4">Featured case study</div>
                 <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight mb-6">
-                    Matalan &mdash; a 36-hour migration, in 30 minutes.
+                    Matalan. A 36-hour migration, in 30 minutes.
                 </h2>
                 <p class="text-muted leading-relaxed mb-8">
                     Millions of images. A one-shot upload window with no rollback. I rebuilt it as a distributed ETL pipeline with idempotent checkpoints, running in parallel across small services.
@@ -180,7 +180,7 @@
                     <div class="font-mono text-xs text-white/60">Free</div>
                 </div>
                 <h3 class="text-xl font-semibold mb-3">Legacy system triage call</h3>
-                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">A 60&ndash;90 minute call. Walk through the system, the pain, and whether it&rsquo;s worth fixing. You leave with a clear read on risk and options.</p>
+                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">A 60 to 90 minute call. Walk through the system, the pain, and whether it&rsquo;s worth fixing. You leave with a clear read on risk and options.</p>
                 <%= link_to "Book a call →", contact_path, class: "font-mono text-sm text-accent-500 hover:text-accent-100 transition-colors" %>
             </div>
 
@@ -191,7 +191,7 @@
                     <div class="font-mono text-xs text-white/60">from £15,000</div>
                 </div>
                 <h3 class="text-xl font-semibold mb-3">Assessment & migration plan</h3>
-                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">Two to four weeks. I get properly inside the system and produce a pragmatic plan to modernise it &mdash; with cost, sequencing and risk called out.</p>
+                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">Two to four weeks. I get properly inside the system and produce a pragmatic plan to modernise it, with cost, sequencing and risk called out.</p>
                 <%= link_to "See what's included →", services_path(anchor: "service-assessment"), class: "font-mono text-sm text-accent-500 hover:text-accent-100 transition-colors" %>
             </div>
 
@@ -208,6 +208,39 @@
     </div>
 </section>
 
+<!-- Also builds -->
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="max-w-3xl mb-12 sm:mb-14">
+            <div class="eyebrow text-accent-500 mb-4">Not a legacy migration?</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
+                Two other things I build for a living.
+            </h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <%= link_to saas_path, class: "group block border border-rule bg-panel/40 rounded-lg p-8 sm:p-10 hover:border-ink transition-colors" do %>
+                <div class="flex items-baseline justify-between mb-4">
+                    <div class="eyebrow text-accent-500">For founders</div>
+                    <div class="font-mono text-xs text-muted">from £40,000</div>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight text-ink mb-3">SaaS builds &amp; MVPs</h3>
+                <p class="text-muted leading-relaxed mb-6">One senior engineer, embedded, shipping every week. From idea to a working product in weeks, not quarters.</p>
+                <span class="inline-flex items-center gap-2 font-mono text-xs text-accent-500 group-hover:gap-3 transition-all">SEE HOW I BUILD <span>→</span></span>
+            <% end %>
+
+            <%= link_to root_path, class: "group block border border-rule bg-panel/40 rounded-lg p-8 sm:p-10 hover:border-ink transition-colors" do %>
+                <div class="flex items-baseline justify-between mb-4">
+                    <div class="eyebrow text-accent-500">For small businesses</div>
+                    <div class="font-mono text-xs text-muted">£649 &middot; live in 2 weeks</div>
+                </div>
+                <h3 class="text-2xl font-semibold tracking-tight text-ink mb-3">Small-business websites</h3>
+                <p class="text-muted leading-relaxed mb-6">A proper website for your business. Fixed price, hosting sorted, built by a real person in Nottingham.</p>
+                <span class="inline-flex items-center gap-2 font-mono text-xs text-accent-500 group-hover:gap-3 transition-all">SEE THE PACKAGE <span>→</span></span>
+            <% end %>
+        </div>
+    </div>
+</section>
+
 <!-- Writing -->
 <% if @latest_posts.any? %>
 <section class="border-t border-rule bg-paper">
@@ -216,7 +249,7 @@
             <div>
                 <div class="eyebrow text-accent-500 mb-4">Writing</div>
                 <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
-                    Notes from the field.
+                    Recent essays.
                 </h2>
             </div>
             <%= link_to posts_path, class: "hidden sm:inline-flex items-center gap-2 text-ink font-medium hover:text-accent-500 transition-colors" do %>

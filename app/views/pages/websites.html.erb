@@ -1,0 +1,156 @@
+<% content_for :title, "Websites for small businesses · Phoenix Software" %>
+
+<!-- Hero -->
+<section class="bg-paper border-b border-rule">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-14 sm:pb-20">
+        <div class="max-w-4xl">
+            <div class="eyebrow text-accent-500 mb-6">Websites for small businesses · Nottingham</div>
+            <h1 class="text-4xl sm:text-6xl font-semibold tracking-tightest leading-[1.05] text-ink mb-8">
+                A proper website for your business. A showcase for your customers to find you.
+            </h1>
+            <p class="text-lg sm:text-xl text-muted leading-relaxed max-w-2xl mb-10">
+                I take care of hosting, security and updates so you never have to learn the technology or worry about it going down. You focus on the business. I keep the website working.
+            </p>
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
+                <%= link_to contact_path, class: "inline-flex items-center gap-2 bg-ink text-paper px-6 py-3.5 rounded-md text-base font-medium hover:bg-accent-500 transition-colors" do %>
+                    Get a quick quote
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+                <% end %>
+                <a href="mailto:contact@phoenixsoftware.dev" class="inline-flex items-center gap-2 text-ink font-medium text-base hover:text-accent-500 transition-colors">
+                    Or email me directly
+                    <span class="font-mono text-sm text-muted">→</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- The package -->
+<section class="bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+            <div class="lg:col-span-5">
+                <div class="eyebrow text-accent-500 mb-4">The package</div>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight mb-6">
+                    Everything a small business actually needs. Nothing you don&rsquo;t.
+                </h2>
+                <p class="text-muted leading-relaxed mb-8">
+                    A website that loads fast on a phone, shows up on Google when people search for you, and has a working contact form that puts enquiries straight in your inbox. That&rsquo;s it. That&rsquo;s the whole thing.
+                </p>
+
+                <div class="border-l-2 border-accent-500 pl-5">
+                    <div class="font-mono text-3xl sm:text-4xl font-semibold text-ink">£649</div>
+                    <div class="text-muted text-sm mt-2">one-off setup &nbsp;·&nbsp; <span class="font-mono">£69/mo</span> hosting &amp; care</div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 border border-rule bg-panel/50 p-8 sm:p-10 rounded-lg">
+                <div class="eyebrow text-muted mb-5">What&rsquo;s included</div>
+                <ul class="space-y-3.5 text-ink">
+                    <% [
+                        "A complete showcase of your work",
+                        "Written and designed for your business",
+                        "Contact form that emails you straight away",
+                        "Looks right on phones, tablets and desktops",
+                        "Domain name registered and DNS handled",
+                        "Hosting, backups and SSL certificate sorted",
+                        "Cancel any time"
+                    ].each do |item| %>
+                        <li class="flex items-start gap-3">
+                            <span class="text-accent-500 font-mono text-sm mt-1">✓</span>
+                            <span><%= item %></span>
+                        </li>
+                    <% end %>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trust -->
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+            <div class="lg:col-span-5">
+                <div class="eyebrow text-accent-500 mb-4">Who&rsquo;s building it</div>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight mb-6">
+                    A real person, in Nottingham, who answers the phone.
+                </h2>
+                <p class="text-ink/85 leading-relaxed mb-4">
+                    I&rsquo;m Harry Boyes. For fifteen years I&rsquo;ve been the engineer that bigger companies call when their software is in trouble. Matalan, Hydro International and others.
+                </p>
+                <p class="text-ink/85 leading-relaxed">
+                    Small business websites are a different job, but the same principle. Build something that actually works, hand it over properly, and be around when you need something changed.
+                </p>
+            </div>
+            <div class="lg:col-span-7">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="border border-rule bg-panel/40 rounded-lg p-6">
+                        <div class="eyebrow text-muted mb-2">Registered business</div>
+                        <div class="text-ink font-medium">Phoenix Software Ltd</div>
+                        <div class="font-mono text-xs text-muted mt-1">Registered in England</div>
+                    </div>
+                    <div class="border border-rule bg-panel/40 rounded-lg p-6">
+                        <div class="eyebrow text-muted mb-2">Based in</div>
+                        <div class="text-ink font-medium">Nottingham, UK</div>
+                        <div class="font-mono text-xs text-muted mt-1">Happy to meet in person</div>
+                    </div>
+                    <div class="border border-rule bg-panel/40 rounded-lg p-6">
+                        <div class="eyebrow text-muted mb-2">Experience</div>
+                        <div class="text-ink font-medium">15+ years building software</div>
+                        <div class="font-mono text-xs text-muted mt-1">Same person, start to finish</div>
+                    </div>
+                    <div class="border border-rule bg-panel/40 rounded-lg p-6">
+                        <div class="eyebrow text-muted mb-2">Contactable</div>
+                        <a href="mailto:contact@phoenixsoftware.dev" class="text-ink font-medium hover:text-accent-500 transition-colors block font-mono text-sm">contact@phoenixsoftware.dev</a>
+                        <div class="font-mono text-xs text-muted mt-1">Reply within one working day</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="border-t border-rule bg-panel/50">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="eyebrow text-accent-500 mb-4">Common questions</div>
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight mb-12">
+            Things people usually ask.
+        </h2>
+        <div class="divide-y divide-rule">
+            <% [
+                ["What if I already have a domain name?", "Perfect. I&rsquo;ll use it. If you don&rsquo;t, I&rsquo;ll register one for you as part of the setup, no extra charge."],
+                ["What happens if I want to change something later?", "Small text, photo and price changes are included in the £69/month. Bigger changes, like a new page or a new section, I&rsquo;ll quote at cost."],
+                ["Do I own the site?", "Yes. Domain, content and code are all yours. If you ever want to move to someone else, I&rsquo;ll help you do it. No lock in."],
+                ["What if I need something the £649 package doesn&rsquo;t cover?", "A booking system, an online shop, a members area. Happy to quote for it as a separate piece of work. No pressure to say yes."]
+            ].each do |q, a| %>
+                <details class="group py-5">
+                    <summary class="flex items-center justify-between cursor-pointer list-none">
+                        <span class="font-semibold text-ink"><%= q.html_safe %></span>
+                        <span class="font-mono text-accent-500 text-lg group-open:rotate-45 transition-transform">+</span>
+                    </summary>
+                    <p class="text-muted leading-relaxed mt-3 pr-8"><%= a.html_safe %></p>
+                </details>
+            <% end %>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+            <div class="lg:col-span-8">
+                <div class="eyebrow text-accent-500 mb-4">Ready to get started</div>
+                <h2 class="text-3xl sm:text-5xl font-semibold tracking-tightest text-ink leading-[1.05]">
+                    Send me a quick message. I&rsquo;ll come back with a proper quote within a day.
+                </h2>
+            </div>
+            <div class="lg:col-span-4 flex flex-col gap-3">
+                <%= link_to "Send an enquiry", contact_path(anchor: "message"), class: "inline-flex items-center justify-between gap-2 bg-ink text-paper px-6 py-4 rounded-md text-base font-medium hover:bg-accent-500 transition-colors" %>
+                <%= link_to "Book a 15-min call", contact_path(anchor: "schedule"), class: "inline-flex items-center justify-between gap-2 border border-ink text-ink px-6 py-4 rounded-md text-base font-medium hover:bg-ink hover:text-paper transition-colors" %>
+            </div>
+        </div>
+    </div>
+</section>

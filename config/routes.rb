@@ -10,11 +10,13 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  root "pages#home"
+  root "pages#websites"
 
+  get "legacy", to: "pages#home", as: :legacy
   get "case-studies", to: "pages#case_studies", as: :case_studies
   get "contact", to: "pages#contact", as: :contact
   get "services", to: "pages#services", as: :services
+  get "saas", to: "pages#saas", as: :saas
 
   resources :posts, only: [:index, :show], param: :slug
 end

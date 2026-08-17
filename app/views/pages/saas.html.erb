@@ -1,0 +1,167 @@
+<% content_for :title, "SaaS builds for founders · Phoenix Software" %>
+
+<!-- Hero -->
+<section class="bg-paper border-b border-rule">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-16 sm:pt-24 pb-14 sm:pb-20">
+        <div class="max-w-4xl">
+            <div class="eyebrow text-accent-500 mb-6">SaaS builds · For founders</div>
+            <h1 class="text-4xl sm:text-6xl font-semibold tracking-tightest leading-[1.05] text-ink mb-8">
+                From idea to a working product, in weeks, not quarters.
+            </h1>
+            <p class="text-lg sm:text-xl text-muted leading-relaxed max-w-2xl mb-10">
+                A senior engineer, embedded, shipping. I build MVPs and complete SaaS products for founders who need to move now, without hiring a team, and without gambling on a rewrite six months in.
+            </p>
+            <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6">
+                <%= link_to contact_path, class: "inline-flex items-center gap-2 bg-ink text-paper px-6 py-3.5 rounded-md text-base font-medium hover:bg-accent-500 transition-colors" do %>
+                    Talk about your build
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 5l7 7-7 7"/></svg>
+                <% end %>
+                <%= link_to case_studies_path, class: "inline-flex items-center gap-2 text-ink font-medium text-base hover:text-accent-500 transition-colors" do %>
+                    See what I&rsquo;ve shipped
+                    <span class="font-mono text-sm text-muted">→</span>
+                <% end %>
+            </div>
+        </div>
+    </div>
+
+    <div class="border-t border-b border-rule bg-panel/60">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 sm:py-10 grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-10">
+            <div>
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">6<span class="text-accent-500">/</span>12<span class="text-muted text-2xl">wk</span></div>
+                <div class="eyebrow text-muted mt-2">Typical MVP timeline</div>
+            </div>
+            <div>
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">15<span class="text-accent-500">+</span><span class="text-muted text-2xl">yrs</span></div>
+                <div class="eyebrow text-muted mt-2">Shipping production software</div>
+            </div>
+            <div>
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">Wk<span class="text-accent-500">·</span>01</div>
+                <div class="eyebrow text-muted mt-2">First working demo</div>
+            </div>
+            <div>
+                <div class="stat-num text-3xl sm:text-4xl font-semibold text-ink">100<span class="text-accent-500">%</span></div>
+                <div class="eyebrow text-muted mt-2">Code you own on day one</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Founders -->
+<section class="bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+        <div class="lg:col-span-4">
+            <div class="eyebrow text-accent-500 mb-4">Who this is for</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
+                Founders who need something real, in front of users, quickly.
+            </h2>
+        </div>
+        <div class="lg:col-span-8 space-y-6 text-lg text-ink/85 leading-relaxed">
+            <p>
+                You&rsquo;ve got a validated idea, or a paying customer waiting on a pilot, or a pitch coming up that needs more than a Figma prototype. You don&rsquo;t have twelve months and £500k to hire a team.
+            </p>
+            <p>
+                What you need is one senior engineer who has shipped this kind of product before, will make the sensible technical calls without a committee, and will hand you back a codebase your next hire can actually work with.
+            </p>
+            <p>
+                That&rsquo;s what this is.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Approach -->
+<section class="border-t border-rule bg-panel/50">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="max-w-3xl mb-12 sm:mb-16">
+            <div class="eyebrow text-accent-500 mb-4">How I build</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
+                Boring tech. Small surface area. Ship every week.
+            </h2>
+        </div>
+        <ol class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">01</div>
+                <h3 class="font-semibold text-ink mb-2">Scope tightly</h3>
+                <p class="text-muted text-sm leading-relaxed">Cut the MVP down to the smallest thing that proves the idea. Everything else waits.</p>
+            </li>
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">02</div>
+                <h3 class="font-semibold text-ink mb-2">Platform agnostic</h3>
+                <p class="text-muted text-sm leading-relaxed">As happy in Vercel and Next.js as I am in Ruby on Rails or .NET. Right tool for the job, not the tool I happened to learn last.</p>
+            </li>
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">03</div>
+                <h3 class="font-semibold text-ink mb-2">Ship weekly</h3>
+                <p class="text-muted text-sm leading-relaxed">A staging URL from week one. You use it, you push back, we adjust. No four-month reveals.</p>
+            </li>
+            <li class="border-t-2 border-ink pt-5">
+                <div class="stat-num text-sm text-muted mb-3">04</div>
+                <h3 class="font-semibold text-ink mb-2">Hand over cleanly</h3>
+                <p class="text-muted text-sm leading-relaxed">Tests, documentation, deploy scripts. The codebase your first engineering hire can pick up on day one.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- Engagements -->
+<section class="border-t border-rule bg-ink text-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+        <div class="max-w-3xl mb-12 sm:mb-16">
+            <div class="eyebrow text-accent-500 mb-4">Ways to work together</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest leading-tight">
+                Two shapes. Pick the one that fits.
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/10 border border-white/10 rounded-lg overflow-hidden">
+            <div class="bg-ink p-8 sm:p-10 flex flex-col">
+                <div class="flex items-baseline justify-between mb-3">
+                    <div class="eyebrow text-accent-500">01 &middot; MVP build</div>
+                    <div class="font-mono text-xs text-white/60">from £40,000</div>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Idea to first paying users</h3>
+                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">Six to twelve weeks. We scope the smallest useful product, I build it, we get it in front of real users. Deployed, tested, documented.</p>
+                <%= link_to "Discuss an MVP →", contact_path(anchor: "message"), class: "font-mono text-sm text-accent-500 hover:text-accent-100 transition-colors" %>
+            </div>
+
+            <div class="bg-ink p-8 sm:p-10 flex flex-col">
+                <div class="flex items-baseline justify-between mb-3">
+                    <div class="eyebrow text-accent-500">02 &middot; Embedded build</div>
+                    <div class="font-mono text-xs text-white/60">from £8,000 / week</div>
+                </div>
+                <h3 class="text-xl font-semibold mb-3">Ongoing product engineering</h3>
+                <p class="text-white/70 text-sm leading-relaxed mb-6 flex-grow">Weekly rate. I work as your senior engineer, shipping features, making architectural calls, mentoring your team if you have one, until you don&rsquo;t need me any more.</p>
+                <%= link_to "Discuss embedded work →", contact_path(anchor: "message"), class: "font-mono text-sm text-accent-500 hover:text-accent-100 transition-colors" %>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Anti-hype -->
+<section class="border-t border-rule bg-paper">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+        <div class="lg:col-span-4">
+            <div class="eyebrow text-accent-500 mb-4">What I won&rsquo;t do</div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tightest text-ink leading-tight">
+                A short list of expensive mistakes I&rsquo;ll talk you out of.
+            </h2>
+        </div>
+        <div class="lg:col-span-8">
+            <ul class="divide-y divide-rule">
+                <% [
+                    ["Microservices in a v1.", "One process. One database. Split it when you have real load, not before."],
+                    ["A native app when a web app works.", "React Native only if you actually need the phone&rsquo;s hardware. Otherwise a mobile-friendly web app ships in a third of the time."],
+                    ["A bespoke design system.", "Use a proven component library. Your customers care what the product does, not that the buttons are hand-crafted."],
+                    ["Rewriting the working thing.", "If there&rsquo;s already code, we improve it incrementally. Rewrites almost always cost twice what you expect and ship without the edge cases the old code handled."]
+                ].each do |title, body| %>
+                    <li class="py-5">
+                        <h3 class="font-semibold text-ink mb-1"><%= title %></h3>
+                        <p class="text-muted leading-relaxed"><%= body.html_safe %></p>
+                    </li>
+                <% end %>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<%= render "pages/cta" %>

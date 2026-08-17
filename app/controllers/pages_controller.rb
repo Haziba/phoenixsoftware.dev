@@ -11,4 +11,10 @@ class PagesController < ApplicationController
 
   def services
   end
+
+  def saas
+  end
+
+  def websites
+  end
 end
