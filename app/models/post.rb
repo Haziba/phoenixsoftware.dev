@@ -28,7 +28,7 @@ class Post
     slug = File.basename(file, ".md")
 
     if content =~ /\A---\s*\n(.*?)\n---\s*\n(.*)/m
-      front_matter = YAML.safe_load($1, permitted_classes: [Date])
+      front_matter = YAML.safe_load($1, permitted_classes: [ Date ])
       body = $2
     else
       front_matter = {}

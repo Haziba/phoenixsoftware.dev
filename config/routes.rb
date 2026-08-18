@@ -19,5 +19,5 @@ Rails.application.routes.draw do
   get "saas", to: "pages#saas", as: :saas
   get "itemo", to: "pages#itemo", as: :itemo
 
-  resources :posts, only: [:index, :show], param: :slug
+  resources :posts, only: [ :index, :show ], param: :slug
 end
