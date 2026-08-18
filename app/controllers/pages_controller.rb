@@ -17,4 +17,7 @@ class PagesController < ApplicationController
 
   def websites
   end
+
+  def itemo
+  end
 end

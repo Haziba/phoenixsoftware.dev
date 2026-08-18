@@ -17,6 +17,7 @@ Rails.application.routes.draw do
   get "contact", to: "pages#contact", as: :contact
   get "services", to: "pages#services", as: :services
   get "saas", to: "pages#saas", as: :saas
+  get "itemo", to: "pages#itemo", as: :itemo
 
   resources :posts, only: [:index, :show], param: :slug
 end
